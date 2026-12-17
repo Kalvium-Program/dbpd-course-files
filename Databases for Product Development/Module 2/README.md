@@ -2,3 +2,4 @@
 
 1. [SQL Scripts with psql and backslash i](SQL%20Scripts%20with%20psql%20and%20backslash%20i/) — build and rerun SQL scripts.
 2. [Search and Sorting](Search%20and%20Sorting/) — download `marketplace.sql` and practise finding, sorting, and limiting product results.
+3. [Working with Filters](Working%20with%20Filters/) — download the practice catalogue and combine product filters.
