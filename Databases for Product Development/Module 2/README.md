@@ -4,3 +4,4 @@
 2. [Search and Sorting](Search%20and%20Sorting/) — download `marketplace.sql` and practise finding, sorting, and limiting product results.
 3. [Working with Filters](Working%20with%20Filters/) — download the practice catalogue and combine product filters.
 4. [Constraints and ON DELETE](Constraints%20and%20ON%20DELETE/) — compare starter and rebuilt learning platform tables, then test the delete rules.
+5. [Changing a Live Table](Changing%20a%20Live%20Table/) — alter an existing placement roster, add timestamps, and keep withdrawn rows on record.
