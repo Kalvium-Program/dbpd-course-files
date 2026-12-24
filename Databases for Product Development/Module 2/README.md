@@ -6,3 +6,4 @@
 4. [Constraints and ON DELETE](Constraints%20and%20ON%20DELETE/) — compare starter and rebuilt learning platform tables, then test the delete rules.
 5. [Changing a Live Table](Changing%20a%20Live%20Table/) — alter an existing placement roster, add timestamps, and keep withdrawn rows on record.
 6. [Combining Data from Two or More Tables](Combining%20Data%20from%20Two%20or%20More%20Tables/) — download the joins practice database and combine orders, customers, products and sellers.
+7. [LEFT JOIN and NULL Handling](LEFT%20JOIN%20and%20NULL%20Handling/) — download the reviews practice database and keep every product, find missing matches, and handle NULL.
