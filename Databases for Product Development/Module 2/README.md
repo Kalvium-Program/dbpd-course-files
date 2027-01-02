@@ -8,3 +8,4 @@
 6. [Combining Data from Two or More Tables](Combining%20Data%20from%20Two%20or%20More%20Tables/) — download the joins practice database and combine orders, customers, products and sellers.
 7. [LEFT JOIN and NULL Handling](LEFT%20JOIN%20and%20NULL%20Handling/) — download the reviews practice database and keep every product, find missing matches, and handle NULL.
 8. [Aggregate Functions](Aggregate%20Functions/) — download the practice database and fill an admin dashboard with COUNT, SUM, AVG, MIN, and MAX.
+9. [GROUP BY and HAVING](GROUP%20BY%20and%20HAVING/) — download the practice database and get one number for each group, then keep only some groups.
